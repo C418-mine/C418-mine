@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hi, I’m Pratyush Das 👋🫪
 
-<!--
-**C418-mine/C418-mine** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Computer Science and Engineering student** at Parul University (B.Tech, IEP – SAP, 2024–2028)
+📍 Vadodara, India
 
-Here are some ideas to get you started:
+## 🛠️ Tech stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Languages**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+
+
+**Tools**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge)
+
+**SAP:** SAP GUI · SAP Fiori · SAP Business Application Studio
+
+## 📚 Core subjects
+
+Data Structures and Algorithms · OOP · Operating Systems · Computer Networks · Distributed Systems · Data Science · Software Development
+
+## 🎓 Certifications
+
+- CertificateOfCompletion_Career Essentials in Generative AI (Microsoft and LinkedIn)
+- claude-academy-badge-ai-fluency-framework-foundations (Claude Academy)
+
+## 📫 Reach me
+
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pratyush37.das@gmail.com)
